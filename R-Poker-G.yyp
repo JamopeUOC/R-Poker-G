@@ -76,7 +76,7 @@
     {"id":{"name":"obj_textresolution","path":"objects/obj_textresolution/obj_textresolution.yy",},},
     {"id":{"name":"ps_loselife","path":"particles/ps_loselife/ps_loselife.yy",},},
     {"id":{"name":"rEnd","path":"rooms/rEnd/rEnd.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"rGame","path":"rooms/rGame/rGame.yy",},},
     {"id":{"name":"rStart","path":"rooms/rStart/rStart.yy",},},
     {"id":{"name":"rVictory","path":"rooms/rVictory/rVictory.yy",},},
     {"id":{"name":"__scribble_class_element","path":"scripts/__scribble_class_element/__scribble_class_element.yy",},},
@@ -286,7 +286,7 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"rStart","path":"rooms/rStart/rStart.yy",},},
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rGame","path":"rooms/rGame/rGame.yy",},},
     {"roomId":{"name":"rVictory","path":"rooms/rVictory/rVictory.yy",},},
     {"roomId":{"name":"rEnd","path":"rooms/rEnd/rEnd.yy",},},
   ],

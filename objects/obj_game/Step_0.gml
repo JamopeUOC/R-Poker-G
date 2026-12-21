@@ -32,24 +32,37 @@ switch (global.gameState) {
 
                 //comparar y quitar vida
                 case 1:
-                    var _result = poker_compare(obj_player.selected_cards, obj_enemy.selected_cards);
+                    var _player = obj_player.selected_cards;
+                    var _enemy = obj_enemy.selected_cards;
+                
+                    var _result = poker_compare(_player, _enemy);
+                
                     if (_result > 0) {
-                        obj_enemy.lifes--;
-                        obj_enemy.shakeLifes = true;
+                        with (obj_enemy) hp_hit(_player, _enemy);
                     }
                     else if (_result < 0) {
-                        obj_player.lifes--;
-                        obj_player.shakeLifes = true;
+                        with (obj_player) hp_hit(_enemy, _player);
                     }
-
-                    res_timer = 60;
+                
+                    res_timer = 120;
                     res_state = 2;
                     break;
 
                 //comprobar muerte y descartar TODA la mano
                 case 2:
-                    if (obj_enemy.lifes <= 0) { room_goto(rVictory); break; }
-                    if (obj_player.lifes <= 0) { room_goto(rEnd); break; }
+                    
+                    if (obj_enemy.hp > obj_enemy.hp_target ||
+                        obj_player.hp > obj_player.hp_target) break;
+                
+                    if (obj_enemy.hp <= 0) {
+                        room_goto(rVictory);
+                        break;
+                    }
+                
+                    if (obj_player.hp <= 0) {
+                        room_goto(rEnd);
+                        break;
+                    }
 
                     with (obj_player) {
                         for (var i = 0; i < array_length(hand); i++) {

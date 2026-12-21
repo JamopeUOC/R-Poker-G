@@ -1,1 +1,0 @@
-shakeLifes = false;

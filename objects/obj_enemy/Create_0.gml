@@ -1,9 +1,6 @@
 hand = [];
 selected_cards = [];
 
-maxLifes = 3;
-lifes = maxLifes;
-
 ai_state = 0;
 ai_timer = 0;
 ai_best = undefined;
@@ -15,4 +12,4 @@ eraseDone = 0;
 swaps_done = 0;
 want_swap = false;
 
-shakeLifes = false;
+hp_init(#F55980);

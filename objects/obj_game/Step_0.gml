@@ -109,7 +109,7 @@ switch (global.gameState) {
                         swapsDone = 0;
                         eraseDone = 0;
                         obj_enemy.discards_done = 0;
-                        obj_enemy.erase_done = 0;
+                        obj_enemy.eraseDone = 0;
                         obj_enemy.swaps_done = 0;
                         global.gameState = GameState.PLAYERTURN
                         res_state = 0;
